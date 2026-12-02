@@ -1,0 +1,4 @@
+# Copy to local.properties and set sdk.dir using Android Studio.
+# Gemini API keys must be stored on the trusted backend, never in this Android project.
+GEMINI_PROXY_URL=
+CLOUD_SYNC_URL=
